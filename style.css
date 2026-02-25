@@ -1,13 +1,83 @@
-body{
+html {
     font-family: 'Oxygen', sans-serif;
+}
+body {
     margin: 0px;
 }
 .navbar{
     background: #415068;
-    display: flex;
-    justify-content: space-evenly;
+  
 }
-.links{
-    display: flex;
-    justify-content: flex-start;
+.navbar div{
+    display: none;
+} 
+.navbar .toggle,
+.navbar .logo{
+    display: inline-block;
+
 }
+.navbar .link{
+    display: block;
+    text-align: center;
+    padding: 1em;
+    text-decoration: none;
+    background: #223047;
+    color: white;
+}
+.navbar .link:hover,
+.navbar .link:active{
+    color: #223047;
+    background: white;
+}
+.navbar .logo{  
+    width: 10em;
+    text-align: center;
+    padding: 1em;
+    color: white;
+}
+
+.navbar a{
+    text-decoration: none;
+
+}
+.navbar .toggle{
+    padding: 1em;
+    color: black;
+}
+@media (min-width:48em) {
+    .navbar{
+        display: flex;
+    }
+    .navbar div{
+        display: flex;
+    }
+    .navbar .links-left,
+    .navbar .links-right{
+        display: flex;
+        flex: 1;
+    }
+    .navbar .link{
+        width: auto;
+    }
+    .navbar .links-right{
+        justify-content: flex-end;
+
+    }
+    .navbar .toggle{
+        display: none;
+    }
+}
+@media (max-width:48em){
+    .navbar.active .toggle{
+        background: #223047;
+        color: white;
+
+    }
+    .navbar .logo{
+        text-align: center;
+    }
+    .navbar.active div{
+        display: block;
+    }
+}
+    
